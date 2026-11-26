@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESTÉTICA & RITMO | Portfólio Editorial: Moda e Cultura Hip Hop</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Syne', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        obsidian: '#0A0A0A',
+                        charcoal: '#141414',
+                        graphite: '#1F1F1F',
+                        gold: {
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                        },
+                        cream: '#F5F5F0'
+                    },
+                    backgroundImage: {
+                        'grid-pattern': "linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px)",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html, body {
+            background-color: #0A0A0A;
+            color: #F5F5F0;
+            overflow-x: hidden;
+            max-width: 100%;
+        }
+
+        img, svg, video, canvas {
+            max-width: 100%;
+        }
+
+        .fluid-h1 {
+            font-size: clamp(2.1rem, 7vw + 0.5rem, 4.5rem);
+            line-height: 1.05;
+        }
+
+        .fluid-h2 {
+            font-size: clamp(1.75rem, 4.5vw + 0.5rem, 3.15rem);
+            line-height: 1.15;
+        }
+
+        .fluid-h3 {
+            font-size: clamp(1.2rem, 2.2vw + 0.4rem, 1.75rem);
+            line-height: 1.25;
+        }
+
+        .fluid-lead {
+            font-size: clamp(0.95rem, 1.2vw + 0.65rem, 1.25rem);
+            line-height: 1.65;
+        }
+
+        .fluid-quote {
+            font-size: clamp(1.15rem, 2.5vw + 0.5rem, 1.875rem);
+            line-height: 1.35;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .touch-target {
+            min-height: 44px;
+            min-width: 44px;
+        }
+
+        .noise-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 50;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .nav-link.active {
+            color: #FBBF24;
+        }
+        .nav-link.active::after {
+            content: '';
+            display: block;
+            width: 100%;
+            height: 2px;
+            background-color: #FBBF24;
+            margin-top: 2px;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A0A0A;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #262626;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #F59E0B;
+        }
+
+        .text-outline {
+            -webkit-text-stroke: 1px rgba(245, 245, 240, 0.28);
+            color: transparent;
+        }
+
+        @media (max-width: 380px) {
+            .text-outline {
+                -webkit-text-stroke: 0.75px rgba(245, 245, 240, 0.35);
+            }
+        }
+    </style>
+</head>
+<body class="bg-obsidian text-cream font-sans antialiased selection:bg-gold-500 selection:text-obsidian bg-grid-pattern bg-[size:40px_40px] sm:bg-[size:48px_48px]">
+
+    <div class="noise-overlay"></div>
+
+    <div id="scroll-progress" class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-gold-600 via-gold-400 to-amber-200 z-50 transition-all duration-150" style="width: 0%;"></div>
+
+    <header id="main-header" class="fixed top-0 w-full z-40 bg-obsidian/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <a href="#hero" class="flex items-center gap-2.5 sm:gap-3 group touch-target">
+                    <div class="w-9 h-9 rounded-lg bg-gold-500 text-obsidian flex items-center justify-center font-display font-extrabold text-base sm:text-lg group-hover:rotate-6 transition-transform flex-shrink-0">
+                        H²
+                    </div>
+                    <div class="min-w-0">
+                        <span class="font-display font-bold tracking-wider text-xs sm:text-base block leading-none truncate">ESTÉTICA & RITMO</span>
+                        <span class="font-mono text-[9px] sm:text-[10px] text-neutral-400 uppercase tracking-widest block mt-0.5 truncate">Dossiê Editorial // 2026</span>
+                    </div>
+                </a>
+
+                <nav class="hidden md:flex items-center space-x-6 lg:space-x-8 font-mono text-xs uppercase tracking-widest">
+                    <a href="#capitulo-01" class="nav-link text-neutral-400 hover:text-white transition-colors py-2">01. História da Moda</a>
+                    <a href="#capitulo-02" class="nav-link text-neutral-400 hover:text-white transition-colors py-2">02. A Conexão</a>
+                    <a href="#capitulo-03" class="nav-link text-neutral-400 hover:text-white transition-colors py-2">03. Importância</a>
+                    <a href="#capitulo-04" class="nav-link text-neutral-400 hover:text-white transition-colors py-2">04. Nova Geração</a>
+                </nav>
+
+                <button id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu de navegação" class="md:hidden touch-target w-11 h-11 rounded-xl bg-charcoal border border-white/15 text-cream hover:border-gold-500 flex items-center justify-center transition-colors">
+                    <i id="menu-icon-open" data-lucide="menu" class="w-5 h-5"></i>
+                    <i id="menu-icon-close" data-lucide="x" class="w-5 h-5 hidden text-gold-400"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-charcoal/98 backdrop-blur-xl border-b border-white/15 px-4 sm:px-6 py-5 shadow-2xl">
+            <nav class="flex flex-col space-y-2 font-mono text-xs uppercase tracking-widest">
+                <a href="#capitulo-01" class="mobile-nav-link touch-target flex items-center justify-between px-4 py-3 rounded-xl bg-obsidian/50 border border-white/5 text-neutral-200 hover:border-gold-500/40 hover:text-gold-400 transition-colors">
+                    <span>01 // História da Moda</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-gold-400"></i>
+                </a>
+                <a href="#capitulo-02" class="mobile-nav-link touch-target flex items-center justify-between px-4 py-3 rounded-xl bg-obsidian/50 border border-white/5 text-neutral-200 hover:border-gold-500/40 hover:text-gold-400 transition-colors">
+                    <span>02 // Conexão Hip Hop</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-gold-400"></i>
+                </a>
+                <a href="#capitulo-03" class="mobile-nav-link touch-target flex items-center justify-between px-4 py-3 rounded-xl bg-obsidian/50 border border-white/5 text-neutral-200 hover:border-gold-500/40 hover:text-gold-400 transition-colors">
+                    <span>03 // Importância Cultural</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-gold-400"></i>
+                </a>
+                <a href="#capitulo-04" class="mobile-nav-link touch-target flex items-center justify-between px-4 py-3 rounded-xl bg-obsidian/50 border border-white/5 text-neutral-200 hover:border-gold-500/40 hover:text-gold-400 transition-colors">
+                    <span>04 // Legado Nova Geração</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-gold-400"></i>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <div id="mobile-menu-backdrop" class="fixed inset-0 bg-black/60 backdrop-blur-xs z-30 hidden md:hidden"></div>
+
+    <section id="hero" class="relative min-h-screen flex items-center pt-24 sm:pt-28 pb-14 sm:pb-20 overflow-hidden">
+        <div class="absolute top-1/4 -left-32 w-72 sm:w-96 h-72 sm:h-96 bg-gold-500/10 rounded-full blur-[100px] sm:blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-10 right-0 w-80 sm:w-[500px] h-80 sm:h-[500px] bg-amber-700/10 rounded-full blur-[120px] sm:blur-[150px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                
+                <div class="lg:col-span-8 space-y-6 sm:space-y-8">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-charcoal border border-white/10 font-mono text-[10px] sm:text-xs text-gold-400 uppercase tracking-widest max-w-full">
+                        <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse flex-shrink-0"></span>
+                        <span class="truncate">Portfólio Curatorial • Cultura Urbana & Vestuário</span>
+                    </div>
+
+                    <h1 class="font-display font-extrabold fluid-h1 tracking-tight break-words">
+                        DO FIO À BATIDA: <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-400 via-amber-200 to-gold-500">
+                            MODA & CULTURA
+                        </span> <br>
+                        <span class="text-outline">HIP HOP</span>
+                    </h1>
+
+                    <p class="text-neutral-300 fluid-lead max-w-2xl font-light">
+                        Uma investigação visual e histórica sobre como o vestuário deixou os salões aristocráticos, ganhou as ruas do Bronx nos anos 1970 e redefiniu para sempre os códigos do luxo, da identidade e da expressão jovem contemporânea.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 pt-2">
+                        <a href="#capitulo-01" class="touch-target inline-flex items-center justify-center gap-3 px-6 sm:px-7 py-3.5 sm:py-4 rounded-xl bg-gold-500 hover:bg-gold-400 text-obsidian font-display font-bold text-xs sm:text-sm uppercase tracking-wider transition-all shadow-lg shadow-gold-500/20 hover:-translate-y-0.5">
+                            Explorar Capítulos
+                            <i data-lucide="arrow-down-right" class="w-5 h-5"></i>
+                        </a>
+                        <button onclick="openCaseModal('bronx73')" class="touch-target inline-flex items-center justify-center gap-3 px-6 sm:px-7 py-3.5 sm:py-4 rounded-xl bg-charcoal hover:bg-graphite text-cream border border-white/15 font-mono text-xs uppercase tracking-wider transition-all">
+                            <i data-lucide="disc" class="w-4 h-4 text-gold-400 flex-shrink-0"></i>
+                            Abrir Dossiê Especial
+                        </button>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-4">
+                    <div class="bg-charcoal/90 backdrop-blur-md border border-white/10 rounded-2xl p-5 sm:p-8 space-y-5 sm:space-y-6 shadow-2xl">
+                        <div class="flex items-center justify-between border-b border-white/10 pb-3.5 sm:pb-4">
+                            <span class="font-mono text-xs text-neutral-400 uppercase">Índice do Projeto</span>
+                            <span class="font-mono text-xs text-gold-400">04 MÓDULOS</span>
+                        </div>
+
+                        <ul class="space-y-2 sm:space-y-3">
+                            <li class="group">
+                                <a href="#capitulo-01" class="touch-target flex items-center justify-between gap-3 p-3 rounded-xl hover:bg-white/5 transition-colors">
+                                    <div>
+                                        <span class="font-mono text-[11px] text-gold-400 block">CAPÍTULO 01</span>
+                                        <span class="font-display font-bold text-sm sm:text-base group-hover:text-gold-400 transition-colors">A História da Moda</span>
+                                    </div>
+                                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-neutral-500 group-hover:text-gold-400 flex-shrink-0"></i>
+                                </a>
+                            </li>
+                            <li class="group">
+                                <a href="#capitulo-02" class="touch-target flex items-center justify-between gap-3 p-3 rounded-xl hover:bg-white/5 transition-colors">
+                                    <div>
+                                        <span class="font-mono text-[11px] text-gold-400 block">CAPÍTULO 02</span>
+                                        <span class="font-display font-bold text-sm sm:text-base group-hover:text-gold-400 transition-colors">Moda & Cultura Hip Hop</span>
+                                    </div>
+                                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-neutral-500 group-hover:text-gold-400 flex-shrink-0"></i>
+                                </a>
+                            </li>
+                            <li class="group">
+                                <a href="#capitulo-03" class="touch-target flex items-center justify-between gap-3 p-3 rounded-xl hover:bg-white/5 transition-colors">
+                                    <div>
+                                        <span class="font-mono text-[11px] text-gold-400 block">CAPÍTULO 03</span>
+                                        <span class="font-display font-bold text-sm sm:text-base group-hover:text-gold-400 transition-colors">Importância no Movimento</span>
+                                    </div>
+                                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-neutral-500 group-hover:text-gold-400 flex-shrink-0"></i>
+                                </a>
+                            </li>
+                            <li class="group">
+                                <a href="#capitulo-04" class="touch-target flex items-center justify-between gap-3 p-3 rounded-xl hover:bg-white/5 transition-colors">
+                                    <div>
+                                        <span class="font-mono text-[11px] text-gold-400 block">CAPÍTULO 04</span>
+                                        <span class="font-display font-bold text-sm sm:text-base group-hover:text-gold-400 transition-colors">Legado para a Nova Geração</span>
+                                    </div>
+                                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-neutral-500 group-hover:text-gold-400 flex-shrink-0"></i>
+                                </a>
+                            </li>
+                        </ul>
+
+                        <div class="pt-3.5 sm:pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs font-mono text-neutral-400">
+                            <span>STATUS: INTERATIVO</span>
+                            <span class="text-emerald-400">● 100% RESPONSIVO</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="capitulo-01" class="py-16 sm:py-24 lg:py-32 border-t border-white/10 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="reveal max-w-3xl mb-10 sm:mb-16">
+                <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 font-mono text-xs text-gold-400 uppercase tracking-widest mb-4">
+                    <span class="px-2.5 py-1 rounded bg-gold-500/10 border border-gold-500/30">Capítulo 01</span>
+                    <span>Fundamentos & Evolução</span>
+                </div>
+                <h2 class="font-display font-extrabold fluid-h2 tracking-tight mb-4 sm:mb-6">
+                    A História da Moda: Do Poder Aristocrático às Ruas
+                </h2>
+                <p class="text-neutral-300 text-sm sm:text-base lg:text-lg leading-relaxed">
+                    Antes de se tornar um megafone cultural nas periferias globais, a moda percorreu séculos como instrumento de distinção social, tecnologia têxtil e ruptura comportamental. Explore a linha do tempo abaixo para entender essa transição.
+                </p>
+            </div>
+
+            <div class="reveal mb-8 sm:mb-10 -mx-4 px-4 sm:mx-0 sm:px-0 overflow-x-auto no-scrollbar">
+                <div class="flex sm:flex-wrap gap-2.5 sm:gap-3 w-max sm:w-auto pb-1" id="timeline-filters">
+                    <button data-era="all" class="era-btn active touch-target whitespace-nowrap px-4 sm:px-5 py-2.5 rounded-xl font-mono text-xs uppercase tracking-wider bg-gold-500 text-obsidian font-bold transition-all">
+                        Todas as Eras
+                    </button>
+                    <button data-era="classica" class="era-btn touch-target whitespace-nowrap px-4 sm:px-5 py-2.5 rounded-xl font-mono text-xs uppercase tracking-wider bg-charcoal text-neutral-300 border border-white/10 hover:border-gold-500/50 transition-all">
+                        Séc. XIX • Alta-Costura
+                    </button>
+                    <button data-era="industrial" class="era-btn touch-target whitespace-nowrap px-4 sm:px-5 py-2.5 rounded-xl font-mono text-xs uppercase tracking-wider bg-charcoal text-neutral-300 border border-white/10 hover:border-gold-500/50 transition-all">
+                        1920–1950 • Prêt-à-Porter
+                    </button>
+                    <button data-era="contracultura" class="era-btn touch-target whitespace-nowrap px-4 sm:px-5 py-2.5 rounded-xl font-mono text-xs uppercase tracking-wider bg-charcoal text-neutral-300 border border-white/10 hover:border-gold-500/50 transition-all">
+                        1960–1970 • Contracultura
+                    </button>
+                    <button data-era="streetwear" class="era-btn touch-target whitespace-nowrap px-4 sm:px-5 py-2.5 rounded-xl font-mono text-xs uppercase tracking-wider bg-charcoal text-neutral-300 border border-white/10 hover:border-gold-500/50 transition-all">
+                        1980+ • Ascensão Streetwear
+                    </button>
+                </div>
+            </div>
+
+            <div class="relative pl-6 sm:pl-0 border-l-2 border-gold-500/30 sm:border-l-0">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6" id="history-grid">
+                    
+                    <article data-category="classica" class="history-card reveal relative bg-charcoal border border-white/10 rounded-2xl p-5 sm:p-6 flex flex-col justify-between hover:border-gold-500/50 transition-all group">
+                        <span class="sm:hidden absolute -left-[31px] top-7 w-3 h-3 rounded-full bg-gold-500 ring-4 ring-obsidian"></span>
+                        <div>
+                            <div class="flex items-center justify-between mb-5 sm:mb-6">
+                                <span class="font-mono text-xs text-gold-400 bg-gold-500/10 px-3 py-1 rounded-full">1858 • PARIS</span>
+                                <i data-lucide="crown" class="w-5 h-5 text-neutral-500 group-hover:text-gold-400 transition-colors"></i>
+                            </div>
+                            <h3 class="font-display font-bold fluid-h3 mb-3">O Nascimento da Alta-Costura</h3>
+                            <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+                                Com Charles Frederick Worth, o estilista deixa de ser um mero artesão anônimo e torna-se criador. A moda era ditada de cima para baixo (efeito <em>trickle-down</em>), exclusiva para a nobreza e alta burguesia europeia.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-white/10 font-mono text-[10px] sm:text-[11px] text-neutral-400 flex flex-wrap justify-between gap-2">
+                            <span>CÓDIGO: EXCLUSIVIDADE</span>
+                            <span>SOB MEDIDA</span>
+                        </div>
+                    </article>
+
+                    <article data-category="industrial" class="history-card reveal relative bg-charcoal border border-white/10 rounded-2xl p-5 sm:p-6 flex flex-col justify-between hover:border-gold-500/50 transition-all group">
+                        <span class="sm:hidden absolute -left-[31px] top-7 w-3 h-3 rounded-full bg-gold-500 ring-4 ring-obsidian"></span>
+                        <div>
+                            <div class="flex items-center justify-between mb-5 sm:mb-6">
+                                <span class="font-mono text-xs text-gold-400 bg-gold-500/10 px-3 py-1 rounded-full">1920–1950</span>
+                                <i data-lucide="scissors" class="w-5 h-5 text-neutral-500 group-hover:text-gold-400 transition-colors"></i>
+                            </div>
+                            <h3 class="font-display font-bold fluid-h3 mb-3">Revolução Industrial & Prêt-à-Porter</h3>
+                            <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+                                A produção em escala, a padronização de tamanhos e estilistas como Coco Chanel libertam os corpos com tecidos confortáveis e roupas "prontas para vestir", democratizando o acesso às tendências urbanas.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-white/10 font-mono text-[10px] sm:text-[11px] text-neutral-400 flex flex-wrap justify-between gap-2">
+                            <span>CÓDIGO: ESCALA</span>
+                            <span>FUNCIONALIDADE</span>
+                        </div>
+                    </article>
+
+                    <article data-category="contracultura" class="history-card reveal relative bg-charcoal border border-white/10 rounded-2xl p-5 sm:p-6 flex flex-col justify-between hover:border-gold-500/50 transition-all group">
+                        <span class="sm:hidden absolute -left-[31px] top-7 w-3 h-3 rounded-full bg-gold-500 ring-4 ring-obsidian"></span>
+                        <div>
+                            <div class="flex items-center justify-between mb-5 sm:mb-6">
+                                <span class="font-mono text-xs text-gold-400 bg-gold-500/10 px-3 py-1 rounded-full">1960–1970</span>
+                                <i data-lucide="flame" class="w-5 h-5 text-neutral-500 group-hover:text-gold-400 transition-colors"></i>
+                            </div>
+                            <h3 class="font-display font-bold fluid-h3 mb-3">Juventude, Jeans & Contracultura</h3>
+                            <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+                                Pela primeira vez, os jovens criam seus próprios códigos visuais. O jeans operário, as jaquetas de couro, os movimentos pelos direitos civis e o estilo <em>Black is Beautiful</em> transformam a roupa em manifesto político.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-white/10 font-mono text-[10px] sm:text-[11px] text-neutral-400 flex flex-wrap justify-between gap-2">
+                            <span>CÓDIGO: REBELDIA</span>
+                            <span>IDENTIDADE</span>
+                        </div>
+                    </article>
+
+                    <article data-category="streetwear" class="history-card reveal relative bg-charcoal border border-white/10 rounded-2xl p-5 sm:p-6 flex flex-col justify-between hover:border-gold-500/50 transition-all group">
+                        <span class="sm:hidden absolute -left-[31px] top-7 w-3 h-3 rounded-full bg-gold-500 ring-4 ring-obsidian"></span>
+                        <div>
+                            <div class="flex items-center justify-between mb-5 sm:mb-6">
+                                <span class="font-mono text-xs text-gold-400 bg-gold-500/10 px-3 py-1 rounded-full">1980–HOJE</span>
+                                <i data-lucide="zap" class="w-5 h-5 text-neutral-500 group-hover:text-gold-400 transition-colors"></i>
+                            </div>
+                            <h3 class="font-display font-bold fluid-h3 mb-3">A Inversão: O Efeito Bubble-Up</h3>
+                            <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+                                A lógica histórica se inverte: a moda passa a nascer nas ruas, nos guetos, nas pistas de skate e nas batalhas de breakdance, forçando as grandes maisons de luxo de Paris e Milão a olharem para a cultura periférica.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-white/10 font-mono text-[10px] sm:text-[11px] text-neutral-400 flex flex-wrap justify-between gap-2">
+                            <span>RUA → PASSARELA</span>
+                            <span>STREETWEAR</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="capitulo-02" class="py-16 sm:py-24 lg:py-32 bg-charcoal/50 border-t border-white/10 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="reveal grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-end mb-12 sm:mb-16">
+                <div class="lg:col-span-7">
+                    <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 font-mono text-xs text-gold-400 uppercase tracking-widest mb-4">
+                        <span class="px-2.5 py-1 rounded bg-gold-500/10 border border-gold-500/30">Capítulo 02</span>
+                        <span>A Conexão Histórica</span>
+                    </div>
+                    <h2 class="font-display font-extrabold fluid-h2 tracking-tight">
+                        Do Bronx para as Passarelas: Como o Hip Hop Ressignificou o Vestir
+                    </h2>
+                </div>
+                <div class="lg:col-span-5">
+                    <p class="text-neutral-300 text-sm sm:text-base leading-relaxed">
+                        Nascido em agosto de 1973 no Bronx (Nova York), o Hip Hop uniu DJing, MCing, Breaking e Graffiti. Mas havia um quinto elemento invisível e imediato: <strong class="text-white">o estilo</strong>. Roupas esportivas e itens cotidianos foram hackeados criativamente para comunicar status, agilidade e orgulho negro e latino.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+
+                <div onclick="openCaseModal('anos80')" role="button" tabindex="0" class="reveal touch-target cursor-pointer group relative overflow-hidden rounded-2xl bg-obsidian border border-white/10 hover:border-gold-500 transition-all p-6 sm:p-7 flex flex-col justify-between min-h-[280px]">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity font-display font-extrabold text-6xl sm:text-7xl select-none pointer-events-none">
+                        '80
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-4">
+                            <span class="px-2.5 py-1 rounded-full bg-gold-500 text-obsidian font-mono text-[11px] font-bold">ERA 01</span>
+                            <span class="font-mono text-[11px] text-neutral-400 uppercase">Old School & B-Boys</span>
+                        </div>
+                        <h3 class="font-display font-bold fluid-h3 mb-3 group-hover:text-gold-400 transition-colors">
+                            Agasalhos, Tênis sem Cadarço & Correntes
+                        </h3>
+                        <p class="text-neutral-400 text-sm leading-relaxed">
+                            Run-D.M.C. transforma o Adidas Superstar e os conjuntos esportivos em uniforme oficial das ruas, enquanto Dapper Dan remixa logotipos de luxo no Harlem.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-white/10 flex items-center justify-between gap-2">
+                        <span class="font-mono text-[11px] text-gold-400 uppercase tracking-wider">Abrir dossiê</span>
+                        <span class="w-10 h-10 rounded-full bg-charcoal group-hover:bg-gold-500 group-hover:text-obsidian flex items-center justify-center transition-colors flex-shrink-0">
+                            <i data-lucide="plus" class="w-4 h-4"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div onclick="openCaseModal('anos90')" role="button" tabindex="0" class="reveal touch-target cursor-pointer group relative overflow-hidden rounded-2xl bg-obsidian border border-white/10 hover:border-gold-500 transition-all p-6 sm:p-7 flex flex-col justify-between min-h-[280px]">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity font-display font-extrabold text-6xl sm:text-7xl select-none pointer-events-none">
+                        '90
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-4">
+                            <span class="px-2.5 py-1 rounded-full bg-gold-500 text-obsidian font-mono text-[11px] font-bold">ERA 02</span>
+                            <span class="font-mono text-[11px] text-neutral-400 uppercase">Golden Era & Oversized</span>
+                        </div>
+                        <h3 class="font-display font-bold fluid-h3 mb-3 group-hover:text-gold-400 transition-colors">
+                            Silhuetas Largas, Timberland & Sneakers
+                        </h3>
+                        <p class="text-neutral-400 text-sm leading-relaxed">
+                            Calças baggy, jaquetas puffer, botas Timberland, bandanas e o fenômeno Air Jordan redefinem as proporções corporais e transformam tênis em objetos de culto.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-white/10 flex items-center justify-between gap-2">
+                        <span class="font-mono text-[11px] text-gold-400 uppercase tracking-wider">Abrir dossiê</span>
+                        <span class="w-10 h-10 rounded-full bg-charcoal group-hover:bg-gold-500 group-hover:text-obsidian flex items-center justify-center transition-colors flex-shrink-0">
+                            <i data-lucide="plus" class="w-4 h-4"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div onclick="openCaseModal('anos2000')" role="button" tabindex="0" class="reveal touch-target cursor-pointer group relative overflow-hidden rounded-2xl bg-obsidian border border-white/10 hover:border-gold-500 transition-all p-6 sm:p-7 flex flex-col justify-between min-h-[280px]">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity font-display font-extrabold text-6xl sm:text-7xl select-none pointer-events-none">
+                        '00
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-4">
+                            <span class="px-2.5 py-1 rounded-full bg-gold-500 text-obsidian font-mono text-[11px] font-bold">ERA 03</span>
+                            <span class="font-mono text-[11px] text-neutral-400 uppercase">Era Bling & Impérios</span>
+                        </div>
+                        <h3 class="font-display font-bold fluid-h3 mb-3 group-hover:text-gold-400 transition-colors">
+                            Maximalismo, Veludo & Marcas Próprias
+                        </h3>
+                        <p class="text-neutral-400 text-sm leading-relaxed">
+                            O Hip Hop domina as paradas globais. Surgem impérios de moda liderados por rappers (Rocawear, Sean John, Baby Phat), veludo, grillz e estética de ostentação.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-white/10 flex items-center justify-between gap-2">
+                        <span class="font-mono text-[11px] text-gold-400 uppercase tracking-wider">Abrir dossiê</span>
+                        <span class="w-10 h-10 rounded-full bg-charcoal group-hover:bg-gold-500 group-hover:text-obsidian flex items-center justify-center transition-colors flex-shrink-0">
+                            <i data-lucide="plus" class="w-4 h-4"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div onclick="openCaseModal('anos2010')" role="button" tabindex="0" class="reveal touch-target cursor-pointer group relative overflow-hidden rounded-2xl bg-obsidian border border-white/10 hover:border-gold-500 transition-all p-6 sm:p-7 flex flex-col justify-between min-h-[280px]">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity font-display font-extrabold text-6xl sm:text-7xl select-none pointer-events-none">
+                        '10+
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-4">
+                            <span class="px-2.5 py-1 rounded-full bg-gold-500 text-obsidian font-mono text-[11px] font-bold">ERA 04</span>
+                            <span class="font-mono text-[11px] text-neutral-400 uppercase">High-Fashion Street</span>
+                        </div>
+                        <h3 class="font-display font-bold fluid-h3 mb-3 group-hover:text-gold-400 transition-colors">
+                            A Tomada das Maisons de Luxo
+                        </h3>
+                        <p class="text-neutral-400 text-sm leading-relaxed">
+                            Com Virgil Abloh na Louis Vuitton e Pharrell Williams, a fronteira entre streetwear e alta-costura desaparece. O Hip Hop torna-se o centro criativo da moda mundial.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-white/10 flex items-center justify-between gap-2">
+                        <span class="font-mono text-[11px] text-gold-400 uppercase tracking-wider">Abrir dossiê</span>
+                        <span class="w-10 h-10 rounded-full bg-charcoal group-hover:bg-gold-500 group-hover:text-obsidian flex items-center justify-center transition-colors flex-shrink-0">
+                            <i data-lucide="plus" class="w-4 h-4"></i>
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="capitulo-03" class="py-16 sm:py-24 lg:py-32 border-t border-white/10 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="reveal max-w-3xl mb-10 sm:mb-14">
+                <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 font-mono text-xs text-gold-400 uppercase tracking-widest mb-4">
+                    <span class="px-2.5 py-1 rounded bg-gold-500/10 border border-gold-500/30">Capítulo 03</span>
+                    <span>Análise Cultural & Semiótica</span>
+                </div>
+                <h2 class="font-display font-extrabold fluid-h2 tracking-tight mb-4 sm:mb-6">
+                    Por Que a Moda é Vital Dentro da Cultura Hip Hop?
+                </h2>
+                <p class="text-neutral-300 text-sm sm:text-base lg:text-lg leading-relaxed">
+                    No Hip Hop, a roupa nunca foi futilidade. Em contextos historicamente marcados pela marginalização socioeconômica, vestir-se com imponência tornou-se uma ferramenta política, comunicativa e econômica. Selecione os pilares abaixo para explorar cada dimensão.
+                </p>
+            </div>
+
+            <div class="reveal bg-charcoal border border-white/10 rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl">
+                <div class="overflow-x-auto no-scrollbar border-b border-white/10 bg-obsidian/60">
+                    <div class="flex lg:grid lg:grid-cols-4 w-max lg:w-full">
+                        <button onclick="switchPillarTab('linguagem')" id="tab-linguagem" class="pillar-tab active touch-target min-w-[200px] lg:min-w-0 p-4 sm:p-6 text-left border-r border-white/10 transition-all bg-charcoal relative">
+                            <span class="font-mono text-[11px] sm:text-xs text-gold-400 block mb-1">PILAR 01</span>
+                            <span class="font-display font-bold text-sm sm:text-base text-white">Linguagem Não-Verbal</span>
+                            <span class="tab-indicator block h-0.5 w-full bg-gold-400 mt-3 rounded-full"></span>
+                        </button>
+                        <button onclick="switchPillarTab('resistencia')" id="tab-resistencia" class="pillar-tab touch-target min-w-[200px] lg:min-w-0 p-4 sm:p-6 text-left border-r border-white/10 transition-all hover:bg-white/5 relative">
+                            <span class="font-mono text-[11px] sm:text-xs text-neutral-400 block mb-1">PILAR 02</span>
+                            <span class="font-display font-bold text-sm sm:text-base text-neutral-300">Afirmação & Resistência</span>
+                            <span class="tab-indicator block h-0.5 w-full bg-transparent mt-3 rounded-full"></span>
+                        </button>
+                        <button onclick="switchPillarTab('empreendedorismo')" id="tab-empreendedorismo" class="pillar-tab touch-target min-w-[200px] lg:min-w-0 p-4 sm:p-6 text-left border-r border-white/10 transition-all hover:bg-white/5 relative">
+                            <span class="font-mono text-[11px] sm:text-xs text-neutral-400 block mb-1">PILAR 03</span>
+                            <span class="font-display font-bold text-sm sm:text-base text-neutral-300">Empreendedorismo</span>
+                            <span class="tab-indicator block h-0.5 w-full bg-transparent mt-3 rounded-full"></span>
+                        </button>
+                        <button onclick="switchPillarTab('pertencimento')" id="tab-pertencimento" class="pillar-tab touch-target min-w-[200px] lg:min-w-0 p-4 sm:p-6 text-left transition-all hover:bg-white/5 relative">
+                            <span class="font-mono text-[11px] sm:text-xs text-neutral-400 block mb-1">PILAR 04</span>
+                            <span class="font-display font-bold text-sm sm:text-base text-neutral-300">Pertencimento & Território</span>
+                            <span class="tab-indicator block h-0.5 w-full bg-transparent mt-3 rounded-full"></span>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="pillar-content" class="p-5 sm:p-8 lg:p-12">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="capitulo-04" class="py-16 sm:py-24 lg:py-32 bg-charcoal/50 border-t border-white/10 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="reveal text-left sm:text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+                <div class="inline-flex items-center gap-2 font-mono text-[11px] sm:text-xs text-gold-400 uppercase tracking-widest mb-4 px-3 py-1 rounded-full bg-gold-500/10 border border-gold-500/30">
+                    Capítulo 04 • Futuro & Impacto Contemporâneo
+                </div>
+                <h2 class="font-display font-extrabold fluid-h2 tracking-tight mb-4 sm:mb-6">
+                    Por Que o Hip Hop é Essencial para a Nova Geração?
+                </h2>
+                <p class="text-neutral-300 text-sm sm:text-base lg:text-lg leading-relaxed">
+                    Para a Geração Z e Alpha — conectadas, críticas e plurais —, o Hip Hop ultrapassa o gênero musical: é uma bússola ética e estética que ensina a transformar escassez em inovação e identidade em potência.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-5 sm:gap-6">
+
+                <div class="reveal md:col-span-4 bg-obsidian border border-white/10 rounded-3xl p-8 sm:p-10 flex flex-col justify-between hover:border-gold-500/40 transition-all">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 mb-6">
+                            <i data-lucide="users" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-2xl sm:text-3xl mb-4">
+                            Representatividade Real e Autoestima Periférica
+                        </h3>
+                        <p class="text-neutral-300 text-base leading-relaxed">
+                            O Hip Hop ensina jovens de quebradas, favelas e subúrbios do mundo inteiro (do Bronx ao Capão Redondo, de Atlanta à Ceilândia) que suas histórias, sotaques, corpos e estéticas têm valor global. Ele substitui o complexo de inferioridade pelo orgulho de origem.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="reveal md:col-span-1 lg:col-span-2 bg-obsidian border border-white/10 rounded-2xl sm:rounded-3xl p-6 sm:p-8 flex flex-col justify-between hover:border-gold-500/40 transition-all">
+                    <div>
+                        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 mb-5 sm:mb-6">
+                            <i data-lucide="sparkles" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+                        </div>
+                        <h3 class="font-display font-bold fluid-h3 mb-3 sm:mb-4">
+                            Liberdade Estética & Quebra de Padrões
+                        </h3>
+                        <p class="text-neutral-400 text-sm sm:text-base leading-relaxed">
+                            A nova geração do Hip Hop (como Tyler, The Creator, A$AP Rocky e artistas brasileiros contemporâneos) dissolve barreiras rígidas de gênero, misturando alfaiataria, skate, pérolas e oversized com total autenticidade.
+                        </p>
+                    </div>
+                    <div class="mt-6 font-mono text-xs text-gold-400">
+                        02 // FLUIDEZ CRIATIVA
+                    </div>
+                </div>
+
+                <div class="reveal md:col-span-1 lg:col-span-3 bg-obsidian border border-white/10 rounded-2xl sm:rounded-3xl p-6 sm:p-8 flex flex-col justify-between hover:border-gold-500/40 transition-all">
+                    <div>
+                        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 mb-5 sm:mb-6">
+                            <i data-lucide="recycle" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+                        </div>
+                        <h3 class="font-display font-bold fluid-h3 mb-3 sm:mb-4">
+                            Cultura de Brechó (Thrifting) & Upcycling
+                        </h3>
+                        <p class="text-neutral-400 text-sm sm:text-base leading-relaxed">
+                            O hábito histórico do Hip Hop de garimpar peças vintage e customizar roupas ganhou novo significado ecológico. Hoje, jovens combatem o <em>fast fashion</em> através do <em>upcycling</em>, da economia circular e da moda autoral sustentável.
+                        </p>
+                    </div>
+                    <div class="mt-6 font-mono text-xs text-gold-400">
+                        03 // MODA CIRCULAR & CONSCIENTE
+                    </div>
+                </div>
+
+                <div class="reveal md:col-span-2 lg:col-span-3 bg-obsidian border border-white/10 rounded-2xl sm:rounded-3xl p-6 sm:p-8 flex flex-col justify-between hover:border-gold-500/40 transition-all">
+                    <div>
+                        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 mb-5 sm:mb-6">
+                            <i data-lucide="globe" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+                        </div>
+                        <h3 class="font-display font-bold fluid-h3 mb-3 sm:mb-4">
+                            Consciência Crítica & Criatividade Digital
+                        </h3>
+                        <p class="text-neutral-400 text-sm sm:text-base leading-relaxed">
+                            Em um mundo saturado por algoritmos, o Hip Hop preserva o pensamento crítico, a educação antirracista e a mentalidade "faça você mesmo" (DIY) — inspirando jovens designers, beatmakers e diretores criativos independentes.
+                        </p>
+                    </div>
+                    <div class="mt-6 font-mono text-xs text-gold-400">
+                        04 // PENSAMENTO CRÍTICO & INOVAÇÃO
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="reveal mt-12 sm:mt-16 p-6 sm:p-10 lg:p-12 rounded-2xl sm:rounded-3xl bg-gradient-to-br from-charcoal via-obsidian to-charcoal border border-gold-500/30 text-center relative overflow-hidden">
+                <i data-lucide="quote" class="w-8 h-8 sm:w-10 sm:h-10 text-gold-500/30 mx-auto mb-4"></i>
+                <blockquote class="font-display font-bold fluid-quote max-w-4xl mx-auto mb-5 sm:mb-6">
+                    "O Hip Hop não apenas vestiu uma geração — ele ensinou ao mundo que a verdadeira elegância nasce quando você transforma a sua própria história em arte."
+                </blockquote>
+                <p class="font-mono text-[11px] sm:text-xs text-gold-400 uppercase tracking-widest">
+                    Síntese Curatorial • Portfólio Moda & Cultura Hip Hop
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-obsidian border-t border-white/10 py-12 sm:py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+                <div>
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-8 h-8 rounded-lg bg-gold-500 text-obsidian flex items-center justify-center font-display font-extrabold text-sm">
+                            H²
+                        </div>
+                        <span class="font-display font-bold text-base sm:text-lg tracking-wide">ESTÉTICA & RITMO</span>
+                    </div>
+                    <p class="text-neutral-400 text-sm max-w-md leading-relaxed">
+                        Projeto editorial interativo desenvolvido para estudo e apresentação sobre a evolução da Moda, sua fusão histórica com o Hip Hop e seu impacto sociocultural na juventude contemporânea.
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-6 font-mono text-xs text-neutral-400 w-full md:w-auto">
+                    <div>
+                        <span class="text-white block mb-2.5 font-bold">NAVEGAÇÃO RÁPIDA</span>
+                        <ul class="space-y-1">
+                            <li><a href="#hero" class="touch-target inline-flex items-center hover:text-gold-400 transition-colors">Capa do Portfólio</a></li>
+                            <li><a href="#capitulo-01" class="touch-target inline-flex items-center hover:text-gold-400 transition-colors">01. História da Moda</a></li>
+                            <li><a href="#capitulo-02" class="touch-target inline-flex items-center hover:text-gold-400 transition-colors">02. Conexão Hip Hop</a></li>
+                            <li><a href="#capitulo-03" class="touch-target inline-flex items-center hover:text-gold-400 transition-colors">03. Importância Cultural</a></li>
+                            <li><a href="#capitulo-04" class="touch-target inline-flex items-center hover:text-gold-400 transition-colors">04. Nova Geração</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-10 sm:mt-12 pt-6 sm:pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px] sm:text-xs text-neutral-500 text-center sm:text-left">
+                <span>© 2026 • PORTFÓLIO EDITORIAL — MODA & CULTURA HIP HOP</span>
+                <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="touch-target inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-charcoal border border-white/10 text-neutral-300 hover:text-gold-400 hover:border-gold-500/40 transition-colors">
+                    Voltar ao topo
+                    <i data-lucide="arrow-up" class="w-4 h-4"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <div id="case-modal" role="dialog" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-md">
+        <div class="bg-charcoal border border-white/15 rounded-2xl sm:rounded-3xl w-[92vw] sm:w-full max-w-2xl p-5 sm:p-8 lg:p-10 relative shadow-2xl transform transition-all max-h-[88vh] overflow-y-auto">
+            <button onclick="closeCaseModal()" aria-label="Fechar dossiê" class="touch-target sticky top-0 float-right z-10 w-11 h-11 rounded-full bg-obsidian border border-white/15 flex items-center justify-center text-neutral-300 hover:text-white hover:border-gold-500 transition-colors ml-3 mb-2">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div id="modal-body" class="space-y-5 sm:space-y-6 clear-none">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuBackdrop = document.getElementById('mobile-menu-backdrop');
+        const menuIconOpen = document.getElementById('menu-icon-open');
+        const menuIconClose = document.getElementById('menu-icon-close');
+
+        function toggleMobileMenu(forceClose = false) {
+            const isCurrentlyHidden = mobileMenu.classList.contains('hidden');
+            const shouldOpen = forceClose ? false : isCurrentlyHidden;
+
+            if (shouldOpen) {
+                mobileMenu.classList.remove('hidden');
+                mobileMenuBackdrop.classList.remove('hidden');
+                menuIconOpen.classList.add('hidden');
+                menuIconClose.classList.remove('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', 'true');
+            } else {
+                mobileMenu.classList.add('hidden');
+                mobileMenuBackdrop.classList.add('hidden');
+                menuIconOpen.classList.remove('hidden');
+                menuIconClose.classList.add('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            }
+        }
+
+        mobileMenuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            toggleMobileMenu();
+        });
+
+        mobileMenuBackdrop.addEventListener('click', () => toggleMobileMenu(true));
+
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.classList.contains('hidden') && !mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+                toggleMobileMenu(true);
+            }
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => toggleMobileMenu(true));
+        });
+
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+            document.getElementById('scroll-progress').style.width = scrollPercent + '%';
+
+            const sections = ['capitulo-01', 'capitulo-02', 'capitulo-03', 'capitulo-04'];
+            const navLinks = document.querySelectorAll('.nav-link');
+            let currentSection = '';
+
+            sections.forEach(secId => {
+                const sec = document.getElementById(secId);
+                if (sec) {
+                    const top = sec.offsetTop - 160;
+                    if (scrollTop >= top) {
+                        currentSection = secId;
+                    }
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + currentSection) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.08 });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        const eraButtons = document.querySelectorAll('.era-btn');
+        const historyCards = document.querySelectorAll('.history-card');
+
+        eraButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                eraButtons.forEach(b => {
+                    b.classList.remove('bg-gold-500', 'text-obsidian', 'font-bold');
+                    b.classList.add('bg-charcoal', 'text-neutral-300');
+                });
+                btn.classList.remove('bg-charcoal', 'text-neutral-300');
+                btn.classList.add('bg-gold-500', 'text-obsidian', 'font-bold');
+
+                const selectedEra = btn.getAttribute('data-era');
+
+                historyCards.forEach(card => {
+                    const cardCat = card.getAttribute('data-category');
+                    if (selectedEra === 'all' || cardCat === selectedEra) {
+                        card.style.display = 'flex';
+                        setTimeout(() => card.classList.add('active'), 20);
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        const pillarsData = {
+            linguagem: {
+                badge: "01 // SEMIÓTICA URBANA",
+                title: "A Roupa como Linguagem Não-Verbal",
+                description: "Antes mesmo da primeira rima sair no microfone ou do primeiro passo na roda de break, o visual já comunicava atitude, criatividade e domínio técnico. A escolha de um tênis impecável, o caimento de um boné ou a combinação de cores funcionavam como assinatura pessoal.",
+                highlights: [
+                    "Comunicação instantânea de identidade sem precisar pedir permissão.",
+                    "Customização artesanal (pintura à mão, patches e amarrações exclusivas de cadarços).",
+                    "Estética alinhada à performance: roupas leves e resistentes para dançar e rimar."
+                ],
+                quote: "“No Hip Hop, a forma como você se veste é a capa do seu álbum antes mesmo de apertarem o play.”"
+            },
+            resistencia: {
+                badge: "02 // POLÍTICA DO CORPO",
+                title: "Afirmação Cultural e Resistência",
+                description: "Em sociedades marcadas pelo racismo estrutural, jovens negros e latinos eram frequentemente julgados pela aparência. O Hip Hop subverteu esse estigma transformando símbolos antes criminalizados — como o capuz (hoodie) e as roupas largas — em emblemas de dignidade, poder e respeito.",
+                highlights: [
+                    "Resgate de referências afrocentradas (medalhões da África, cores Pan-Africanas nos anos 80/90).",
+                    "Subversão do luxo tradicional: apropriação criativa de marcas elitistas para mostrar que a periferia também ocupa esses espaços.",
+                    "A roupa como armadura simbólica contra a invisibilidade social."
+                ],
+                quote: "“Vestir-se bem na quebrada sempre foi um ato de dizer: nós existimos e merecemos o melhor.”"
+            },
+            empreendedorismo: {
+                badge: "03 // AUTONOMIA ECONÔMICA",
+                title: "Empreendedorismo & Indústria Própria",
+                description: "Quando as grandes marcas recusavam patrocinar artistas de rap, os próprios ícones do Hip Hop fundaram suas gravadoras e grifes. O movimento provou que o público periférico dita tendências globais e deve ser dono dos lucros gerados pela própria cultura.",
+                highlights: [
+                    "Pioneirismo histórico: o contrato milionário entre Run-D.M.C. e Adidas (1986) inaugurou o marketing moderno entre música e moda.",
+                    "Criação de marcas icônicas como Cross Colours, FUBU ('For Us, By Us'), Rocawear e Yeezy.",
+                    "No Brasil, marcas como Lab Fantasma (Emicida & Fióti) e Pace consolidaram a moda streetwear nacional nas passarelas da SPFW."
+                ],
+                quote: "“De consumidores ignorados a diretores criativos das maiores casas de moda do planeta.”"
+            },
+            pertencimento: {
+                badge: "04 // IDENTIDADE COLETIVA",
+                title: "Pertencimento Comunitário e Território",
+                description: "Cada região desenvolveu seu próprio dialeto visual dentro do Hip Hop — da Costa Leste à Costa Oeste dos EUA, passando pelo estilo único das batalhas de rima e bailes no Brasil. O vestuário cria laços imediatos de irmandade entre desconhecidos.",
+                highlights: [
+                    "Códigos regionais: botas pesadas e jaquetas no inverno de Nova York; camisetas brancas, bermudas e tênis clássicos na Califórnia e no Brasil.",
+                    "Fortalecimento das crews (coletivos): jaquetas personalizadas com o nome do grupo criam senso de família e proteção.",
+                    "Conexão intergeracional entre veteranos (O.G.s) e novos talentos."
+                ],
+                quote: "“Onde quer que você esteja no mundo, basta olhar os pés e a atitude para reconhecer alguém da cultura.”"
+            }
+        };
+
+        function switchPillarTab(key) {
+            document.querySelectorAll('.pillar-tab').forEach(tab => {
+                tab.classList.remove('active', 'bg-charcoal');
+                tab.classList.add('hover:bg-white/5');
+                tab.querySelector('span:nth-child(1)').classList.replace('text-gold-400', 'text-neutral-400');
+                tab.querySelector('span:nth-child(2)').classList.replace('text-white', 'text-neutral-300');
+                const indicator = tab.querySelector('.tab-indicator');
+                if (indicator) indicator.classList.replace('bg-gold-400', 'bg-transparent');
+            });
+
+            const activeTab = document.getElementById('tab-' + key);
+            activeTab.classList.add('active', 'bg-charcoal');
+            activeTab.classList.remove('hover:bg-white/5');
+            activeTab.querySelector('span:nth-child(1)').classList.replace('text-neutral-400', 'text-gold-400');
+            activeTab.querySelector('span:nth-child(2)').classList.replace('text-neutral-300', 'text-white');
+            const activeIndicator = activeTab.querySelector('.tab-indicator');
+            if (activeIndicator) activeIndicator.classList.replace('bg-transparent', 'bg-gold-400');
+
+            activeTab.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+
+            const data = pillarsData[key];
+            const container = document.getElementById('pillar-content');
+            container.innerHTML = `
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-4 sm:space-y-5">
+                        <span class="font-mono text-xs text-gold-400 tracking-widest uppercase block">${data.badge}</span>
+                        <h3 class="font-display font-bold fluid-h3 text-white">${data.title}</h3>
+                        <p class="text-neutral-300 text-sm sm:text-base lg:text-lg leading-relaxed">${data.description}</p>
+                        
+                        <div class="pt-3 sm:pt-4 space-y-3">
+                            ${data.highlights.map(item => `
+                                <div class="flex items-start gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-gold-500/20 text-gold-400 flex items-center justify-center flex-shrink-0 mt-0.5 text-xs">✓</span>
+                                    <span class="text-neutral-300 text-sm sm:text-base leading-relaxed">${item}</span>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5">
+                        <div class="bg-obsidian border border-white/10 rounded-2xl p-5 sm:p-8 space-y-4">
+                            <span class="font-mono text-[11px] text-neutral-400 uppercase tracking-widest block">Síntese Conceitual</span>
+                            <p class="font-display font-bold text-base sm:text-xl text-gold-400 leading-snug">
+                                ${data.quote}
+                            </p>
+                            <div class="pt-4 border-t border-white/10 flex items-center justify-between font-mono text-[11px] sm:text-xs text-neutral-500">
+                                <span>CULTURA HIP HOP</span>
+                                <span>MÓDULO ANALÍTICO</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        switchPillarTab('linguagem');
+
+        const caseStudies = {
+            bronx73: {
+                tag: "DOSSIÊ ESPECIAL • 11 DE AGOSTO DE 1973",
+                title: "1520 Sedgwick Avenue: O Marco Zero Estético",
+                summary: "Na festa de volta às aulas organizada por DJ Kool Herc no Bronx, a moda nasceu da necessidade prática e da inventividade juvenil.",
+                details: [
+                    "<strong>O Código dos B-Boys:</strong> Os dançarinos precisavam de roupas que permitissem giros no chão (headspins e windmills) sem rasgar. Agasalhos de náilon, calças de sarja resistentes e tênis leves de sola aderente (como Puma Clyde e Adidas) tornaram-se equipamentos essenciais.",
+                    "<strong>Impecabilidade como Regra:</strong> Mesmo com recursos limitados, os jovens passavam horas limpando seus tênis com escovas de dente e passando vincos perfeitos nas calças — estar 'fresh' (impecável) era questão de honra."
+                ],
+                icons: ["Adidas Superstar", "Puma Suede", "Chapéu Kangol", "Calças Lee vincadas"]
+            },
+            anos80: {
+                tag: "ESTUDO DE CASO 01 • DÉCADA DE 1980",
+                title: "Old School: Run-D.M.C. & O Alfaiate do Harlem",
+                summary: "Os anos 80 consolidaram o visual clássico do Hip Hop e desafiaram diretamente as barreiras corporativas da moda.",
+                details: [
+                    "<strong>My Adidas (1986):</strong> O grupo Run-D.M.C. subia ao palco com agasalhos pretos, chapéus fedora e tênis Adidas sem cadarço (inspirados na estética prisional subvertida). No Madison Square Garden, milhares de fãs ergueram seus tênis no ar, levando a marca a assinar o primeiro grande contrato não-esportivo da história.",
+                    "<strong>Dapper Dan:</strong> No Harlem, o alfaiate Daniel Day criava peças exclusivas usando tecidos estampados com logotipos de Gucci, Louis Vuitton e Fendi em silhuetas streetwear — antecipando em 30 anos as colaborações de luxo atuais."
+                ],
+                icons: ["Correntes de ouro grossas", "Agasalhos Tracksuit", "Tênis sem cadarço", "Óculos Cazal"]
+            },
+            anos90: {
+                tag: "ESTUDO DE CASO 02 • DÉCADA DE 1990",
+                title: "Golden Era: Oversized, Workwear & Sneakerheads",
+                summary: "A década de ouro do rap expandiu as proporções do vestuário e transformou peças utilitárias em ícones de estilo urbano.",
+                details: [
+                    "<strong>A Estética Oversized:</strong> Roupas folgadas refletiam tanto o conforto para a dança quanto a herança de irmãos mais velhos passando roupas aos mais novos — transformada em estilo deliberado e imponente.",
+                    "<strong>Da Obra para o Palco:</strong> Botas Timberland amarelas (criadas para trabalhadores da construção civil), macacões Carhartt e jaquetas The North Face foram adotados por artistas como Wu-Tang Clan, Nas e Tupac Shakur."
+                ],
+                icons: ["Botas Timberland", "Calças Baggy", "Bandanas", "Air Jordan & Nike Air Force 1"]
+            },
+            anos2000: {
+                tag: "ESTUDO DE CASO 03 • ANOS 2000",
+                title: "Era Bling: Maximalismo & Impérios Empresariais",
+                summary: "Com o Hip Hop tornando-se o gênero musical mais lucrativo do mundo, a estética celebrou a ascensão financeira e a independência criativa.",
+                details: [
+                    "<strong>Marcas Criadas por Artistas:</strong> Jay-Z (Rocawear), P. Diddy (Sean John) e Kimora Lee Simmons (Baby Phat) faturaram centenas de milhões de dólares, provando que artistas de Hip Hop sabiam gerir impérios globais de moda.",
+                    "<strong>Estética Maximalista:</strong> Conjuntos de veludo Juicy Couture, camisetas extralongas, bonés New Era aba reta e joias cravejadas (bling-bling) marcaram a cultura pop da virada do milênio."
+                ],
+                icons: ["Conjuntos de Veludo", "Bonés New Era", "Grillz & Joias", "Grifes de Artistas"]
+            },
+            anos2010: {
+                tag: "ESTUDO DE CASO 04 • 2010 ATÉ HOJE",
+                title: "A Conquista da Alta-Costura: O Legado Virgil Abloh",
+                summary: "O streetwear deixou de pedir licença para entrar nas semanas de moda de Paris e Milão — ele assumiu a direção criativa delas.",
+                details: [
+                    "<strong>Virgil Abloh na Louis Vuitton (2018):</strong> Primeiro diretor artístico negro da história da maison francesa, Virgil conectou diretamente a cultura do skate, do graffiti e do Hip Hop ao topo do luxo mundial, abrindo caminho para Pharrell Williams.",
+                    "<strong>No Brasil:</strong> A Lab Fantasma (Emicida e Fióti) fez história na São Paulo Fashion Week ao colocar corpos negros, periféricos e mensagens de resistência no centro da passarela nacional."
+                ],
+                icons: ["Off-White & Louis Vuitton", "Colaborações Limitadas (Drops)", "Lab Fantasma (SPFW)", "Alfaiataria + Streetwear"]
+            }
+        };
+
+        function openCaseModal(id) {
+            const data = caseStudies[id];
+            if (!data) return;
+
+            const modal = document.getElementById('case-modal');
+            const body = document.getElementById('modal-body');
+
+            body.innerHTML = `
+                <div>
+                    <span class="font-mono text-[11px] sm:text-xs text-gold-400 uppercase tracking-widest block mb-2">${data.tag}</span>
+                    <h3 class="font-display font-extrabold fluid-h3 text-white leading-tight">${data.title}</h3>
+                </div>
+
+                <p class="text-neutral-300 text-sm sm:text-base leading-relaxed border-l-2 border-gold-500 pl-3.5 sm:pl-4">
+                    ${data.summary}
+                </p>
+
+                <div class="space-y-3 sm:space-y-4">
+                    ${data.details.map(p => `<p class="text-neutral-300 text-sm sm:text-base leading-relaxed bg-obsidian/70 p-3.5 sm:p-4 rounded-xl border border-white/5">${p}</p>`).join('')}
+                </div>
+
+                <div class="pt-4 border-t border-white/10">
+                    <span class="font-mono text-[11px] sm:text-xs text-neutral-400 uppercase block mb-3">Elementos-Chave da Época:</span>
+                    <div class="flex flex-wrap gap-2">
+                        ${data.icons.map(icon => `<span class="px-3 py-1.5 rounded-lg bg-gold-500/10 border border-gold-500/30 text-gold-400 font-mono text-[11px] sm:text-xs">${icon}</span>`).join('')}
+                    </div>
+                </div>
+            `;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCaseModal() {
+            const modal = document.getElementById('case-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = 'auto';
+        }
+
+        document.querySelectorAll('[role="button"]').forEach(el => {
+            el.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    el.click();
+                }
+            });
+        });
+
+        document.getElementById('case-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'case-modal') closeCaseModal();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeCaseModal();
+                toggleMobileMenu(true);
+            }
+        });
+    </script>
+</body>
+</html>
